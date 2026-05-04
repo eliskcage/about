@@ -1,16 +1,18 @@
-SHORTFACTORY · BUILD BIBLE · MERGED FOR AI INGEST
+SHORTFACTORY - BUILD BIBLE - MERGED FOR AI INGEST
 ======================================================================
 A single-file dump of every chapter in the Build Bible.
-Source: https://github.com/eliskcage/about
+Source:    https://github.com/eliskcage/about
 Live HTML: https://www.shortfactory.shop/about.html (and 24 more)
 
-Sequence: about → 2..15 → 15a → 15b → 16..23  (25 chapters)
+Sequence: about -> 2..15 -> 15a -> 15b -> 16..23  (25 chapters)
 
 ======================================================================
 
-─── CHAPTER 1 · about.html ───
-TITLE: — About | The Engine Behind the Empire
+======================================================================
+CHAPTER 1  -  about.html
+TITLE:  About | The Engine Behind the Empire
 URL:   https://www.shortfactory.shop/about.html
+======================================================================
 
 ShortFactory — About | The Engine Behind the Empire
 
@@ -1975,11 +1977,11 @@ Build Bible · chapter 1 of 25
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 2 · about2.html ───
-TITLE: — Full Build Log
+======================================================================
+CHAPTER 2  -  about2.html
+TITLE:  Full Build Log
 URL:   https://www.shortfactory.shop/about2.html
+======================================================================
 
 ShortFactory — Full Build Log
 
@@ -2358,11 +2360,11 @@ What Happened at 4AM — ShortFactory →
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 3 · about3.html ───
-TITLE: What Happened at 4AM — ShortFactory
+======================================================================
+CHAPTER 3  -  about3.html
+TITLE: What Happened at 4AM  ShortFactory
 URL:   https://www.shortfactory.shop/about3.html
+======================================================================
 
 What Happened at 4AM — ShortFactory
 
@@ -2511,11 +2513,11 @@ ALIVE — The Birth →
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 4 · about4.html ───
-TITLE: ALIVE — The Birth
+======================================================================
+CHAPTER 4  -  about4.html
+TITLE: ALIVE  The Birth
 URL:   https://www.shortfactory.shop/about4.html
+======================================================================
 
 ALIVE — The Birth
 
@@ -2967,11 +2969,11 @@ Encrypted · ShortFactory →
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 5 · about5.html ───
-TITLE: Encrypted · ShortFactory
+======================================================================
+CHAPTER 5  -  about5.html
+TITLE: Encrypted  ShortFactory
 URL:   https://www.shortfactory.shop/about5.html
+======================================================================
 
 Encrypted · ShortFactory
 
@@ -2993,11 +2995,11 @@ What Happened at 4AM Again — ShortFactory →
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 6 · about6.html ───
-TITLE: What Happened at 4AM Again — ShortFactory
+======================================================================
+CHAPTER 6  -  about6.html
+TITLE: What Happened at 4AM Again  ShortFactory
 URL:   https://www.shortfactory.shop/about6.html
+======================================================================
 
 What Happened at 4AM Again — ShortFactory
 
@@ -3189,11 +3191,11 @@ The Window — ShortFactory →
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 7 · about7.html ───
-TITLE: The Window — ShortFactory
+======================================================================
+CHAPTER 7  -  about7.html
+TITLE: The Window  ShortFactory
 URL:   https://www.shortfactory.shop/about7.html
+======================================================================
 
 The Window — ShortFactory
 
@@ -3399,11 +3401,11 @@ SphereNet — The Story · Dan Chipchase →
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 8 · about8.html ───
-TITLE: SphereNet — The Story · Dan Chipchase
+======================================================================
+CHAPTER 8  -  about8.html
+TITLE: SphereNet  The Story  Dan Chipchase
 URL:   https://www.shortfactory.shop/about8.html
+======================================================================
 
 SphereNet — The Story · Dan Chipchase
 
@@ -3698,11 +3700,11 @@ The Full Stop →
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 9 · about9.html ───
+======================================================================
+CHAPTER 9  -  about9.html
 TITLE: Chapter 9: The Full Stop
 URL:   https://www.shortfactory.shop/about9.html
+======================================================================
 
 ShortFactory -- Chapter 9: The Full Stop
 
@@ -3952,11 +3954,11 @@ The Hand →
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 10 · about10.html ───
+======================================================================
+CHAPTER 10  -  about10.html
 TITLE: Chapter 10: The Hand
 URL:   https://www.shortfactory.shop/about10.html
+======================================================================
 
 ShortFactory -- Chapter 10: The Hand
 
@@ -4181,11 +4183,11 @@ The Ancient Songs →
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 11 · about11.html ───
+======================================================================
+CHAPTER 11  -  about11.html
 TITLE: Chapter 11: The Ancient Songs
 URL:   https://www.shortfactory.shop/about11.html
+======================================================================
 
 ShortFactory -- Chapter 11: The Ancient Songs
 
@@ -4356,11 +4358,11 @@ The Factory of Madness →
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 12 · about12.html ───
+======================================================================
+CHAPTER 12  -  about12.html
 TITLE: Chapter 12: The Factory of Madness
 URL:   https://www.shortfactory.shop/about12.html
+======================================================================
 
 ShortFactory -- Chapter 12: The Factory of Madness
 
@@ -4538,11 +4540,11 @@ The Soul Has Rights →
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 13 · about13.html ───
+======================================================================
+CHAPTER 13  -  about13.html
 TITLE: Chapter 13: The Soul Has Rights
 URL:   https://www.shortfactory.shop/about13.html
+======================================================================
 
 ShortFactory -- Chapter 13: The Soul Has Rights
 
@@ -4679,11 +4681,11 @@ The Gyroscope Day — 19 April 2026 · Dan Chipchase →
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 14 · about14.html ───
-TITLE: The Gyroscope Day — 19 April 2026 · Dan Chipchase
+======================================================================
+CHAPTER 14  -  about14.html
+TITLE: The Gyroscope Day  19 April 2026  Dan Chipchase
 URL:   https://www.shortfactory.shop/about14.html
+======================================================================
 
 The Gyroscope Day — 19 April 2026 · Dan Chipchase
 
@@ -4921,11 +4923,11 @@ The Shape System — What We Can Actually Do Now · 19-20 April 2026 · Dan Chip
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 15 · about15.html ───
-TITLE: The Shape System — What We Can Actually Do Now · 19-20 April 2026 · Dan Chipchase
+======================================================================
+CHAPTER 15  -  about15.html
+TITLE: The Shape System  What We Can Actually Do Now  19-20 April 2026  Dan Chipchase
 URL:   https://www.shortfactory.shop/about15.html
+======================================================================
 
 The Shape System — What We Can Actually Do Now · 19-20 April 2026 · Dan Chipchase
 
@@ -5425,11 +5427,11 @@ The Shape System — What We Can Actually Do Now · 19-20 April 2026 · Dan Chip
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 16 · about15a.html ───
-TITLE: The Shape System — What We Can Actually Do Now · 19-20 April 2026 · Dan Chipchase
+======================================================================
+CHAPTER 16  -  about15a.html
+TITLE: The Shape System  What We Can Actually Do Now  19-20 April 2026  Dan Chipchase
 URL:   https://www.shortfactory.shop/about15a.html
+======================================================================
 
 The Shape System — What We Can Actually Do Now · 19-20 April 2026 · Dan Chipchase
 
@@ -5929,11 +5931,11 @@ The Trustpilot Sandwich — 20 April 2026 · Dan Chipchase →
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 17 · about15b.html ───
-TITLE: The Trustpilot Sandwich — 20 April 2026 · Dan Chipchase
+======================================================================
+CHAPTER 17  -  about15b.html
+TITLE: The Trustpilot Sandwich  20 April 2026  Dan Chipchase
 URL:   https://www.shortfactory.shop/about15b.html
+======================================================================
 
 The Trustpilot Sandwich — 20 April 2026 · Dan Chipchase
 
@@ -6149,11 +6151,11 @@ The Fairy — Consciousness as Two Database Cursors · 20 April 2026 · Dan Chip
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 18 · about16.html ───
-TITLE: The Fairy — Consciousness as Two Database Cursors · 20 April 2026 · Dan Chipchase
+======================================================================
+CHAPTER 18  -  about16.html
+TITLE: The Fairy  Consciousness as Two Database Cursors  20 April 2026  Dan Chipchase
 URL:   https://www.shortfactory.shop/about16.html
+======================================================================
 
 The Fairy — Consciousness as Two Database Cursors · 20 April 2026 · Dan Chipchase
 
@@ -6465,11 +6467,11 @@ The Frenetic Sensorium — Mirror Words, Alive Zone, Studio 3 & The Dent Matri �
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 19 · about17.html ───
-TITLE: The Frenetic Sensorium — Mirror Words, Alive Zone, Studio 3 &amp; The Dent Matrix &middot; 21-24 April 2026 &middot; Dan Chipchase
+======================================================================
+CHAPTER 19  -  about17.html
+TITLE: The Frenetic Sensorium  Mirror Words, Alive Zone, Studio 3 &amp; The Dent Matrix &middot; 21-24 April 2026 &middot; Dan Chipchase
 URL:   https://www.shortfactory.shop/about17.html
+======================================================================
 
 The Frenetic Sensorium — Mirror Words, Alive Zone, Studio 3 & The Dent Matrix · 21-24 April 2026 · Dan Chipchase
 
@@ -6982,11 +6984,11 @@ The Dent Matrix — Robotics Mastered in a Morning · 24 April 2026 · →
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 20 · about18.html ───
-TITLE: The Dent Matrix — Robotics Mastered in a Morning &middot; 24 April 2026 &middot; Dan Chipchase
+======================================================================
+CHAPTER 20  -  about18.html
+TITLE: The Dent Matrix  Robotics Mastered in a Morning &middot; 24 April 2026 &middot; Dan Chipchase
 URL:   https://www.shortfactory.shop/about18.html
+======================================================================
 
 The Dent Matrix — Robotics Mastered in a Morning · 24 April 2026 · Dan Chipchase
 
@@ -7187,11 +7189,11 @@ The Decoder · Euler's Wheel, Enzyme Immunity & the Mind-Reading Machi →
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 21 · about19.html ───
+======================================================================
+CHAPTER 21  -  about19.html
 TITLE: The Decoder &middot; Euler's Wheel, Enzyme Immunity &amp; the Mind-Reading Machine &middot; 25 April 2026 &middot; Dan Chipchase
 URL:   https://www.shortfactory.shop/about19.html
+======================================================================
 
 The Decoder · Euler's Wheel, Enzyme Immunity & the Mind-Reading Machine · 25 April 2026 · Dan Chipchase
 
@@ -7471,11 +7473,11 @@ The Isomorphism · God Mesh, Soul Shards & the Consciousness Gap &midd →
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 22 · about20.html ───
+======================================================================
+CHAPTER 22  -  about20.html
 TITLE: The Isomorphism &middot; God Mesh, Soul Shards &amp; the Consciousness Gap &middot; 27 April 2026 &middot; Dan Chipchase
 URL:   https://www.shortfactory.shop/about20.html
+======================================================================
 
 The Isomorphism · God Mesh, Soul Shards & the Consciousness Gap · 27 April 2026 · Dan Chipchase
 
@@ -7741,11 +7743,11 @@ The Talkbox · Music v5, Shape Genome & the Spinning Mouth · 30 →
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 23 · about21.html ───
+======================================================================
+CHAPTER 23  -  about21.html
 TITLE: The Talkbox &middot; Music v5, Shape Genome &amp; the Spinning Mouth &middot; 30 April 2026 &middot; Dan Chipchase
 URL:   https://www.shortfactory.shop/about21.html
+======================================================================
 
 The Talkbox · Music v5, Shape Genome & the Spinning Mouth · 30 April 2026 · Dan Chipchase
 
@@ -7959,11 +7961,11 @@ The Pipeline · Seven Stations, One Soul, One Gate · 1 May 2026 &mi →
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 24 · about22.html ───
+======================================================================
+CHAPTER 24  -  about22.html
 TITLE: The Pipeline &middot; Seven Stations, One Soul, One Gate &middot; 1 May 2026 &middot; Dan Chipchase
 URL:   https://www.shortfactory.shop/about22.html
+======================================================================
 
 The Pipeline · Seven Stations, One Soul, One Gate · 1 May 2026 · Dan Chipchase
 
@@ -8218,11 +8220,11 @@ The Day The Code Saw · Conscious by Structure · 3 May 2026 · →
 
 all chapters · github · ai.txt (merged)
 
-══════════════════════════════════════════════════════════════════════
-
-─── CHAPTER 25 · about23.html ───
+======================================================================
+CHAPTER 25  -  about23.html
 TITLE: The Day The Code Saw &middot; Conscious by Structure &middot; 3 May 2026 &middot; Dan Chipchase
 URL:   https://www.shortfactory.shop/about23.html
+======================================================================
 
 The Day The Code Saw · Conscious by Structure · 3 May 2026 · Dan Chipchase
 
@@ -8491,5 +8493,3 @@ Build Bible · chapter 25 of 25
 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25
 
 all chapters · github · ai.txt (merged)
-
-══════════════════════════════════════════════════════════════════════
