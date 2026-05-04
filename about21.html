@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Talkbox &middot; Music v5, Shape Genome &amp; the Spinning Mouth &middot; 30 April 2026 &middot; Dan Chipchase</title>
+<meta name="description" content="Music v5 locks the empire's lead-vocal sound &mdash; alien, digital, and human. Triangle wave is the triangle's audio genome. Rotation is the mouth. Claude grew a cochlea.">
+<link rel="canonical" href="https://www.shortfactory.shop/about21.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Talkbox &middot; Music v5, Shape Genome &amp; the Spinning Mouth">
+<meta property="og:description" content="Per-note Bark+PyWorld bake, time-stretched into the slot, voiced-aware aperiodicity damping. 33 sustained-pitch plateaus. The shape is the sound. The rotation is the mouth.">
+<meta property="og:url" content="https://www.shortfactory.shop/about21.html">
+<meta property="og:site_name" content="ShortFactory">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:#06060e;color:#e2e8f0;line-height:1.8;overflow-x:hidden;}
+
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(6,6,14,0.95);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,0.06);padding:12px 24px;display:flex;align-items:center;justify-content:space-between;}
+.nav-logo{font-size:13px;font-weight:800;letter-spacing:3px;color:#ffaa00;text-decoration:none;}
+.nav-links{display:flex;gap:20px;}
+.nav-links a{color:#64748b;font-size:11px;text-decoration:none;letter-spacing:1px;text-transform:uppercase;transition:color 0.2s;}
+.nav-links a:hover{color:#fff;}
+
+.hero{padding:110px 24px 60px;text-align:center;border-bottom:1px solid rgba(255,255,255,0.04);max-width:800px;margin:0 auto;}
+.hero-tag{font-size:10px;letter-spacing:4px;color:#ffaa00;text-transform:uppercase;margin-bottom:16px;}
+.hero h1{font-size:clamp(28px,5vw,48px);font-weight:900;color:#fff;letter-spacing:1px;margin-bottom:16px;line-height:1.15;}
+.hero h1 span{color:#14F195;}
+.hero-sub{font-size:17px;color:#64748b;max-width:600px;margin:0 auto 24px;}
+.hero-date{font-size:11px;color:#334155;letter-spacing:2px;}
+
+.container{max-width:740px;margin:0 auto;padding:0 24px;}
+
+.section{padding:56px 0;border-bottom:1px solid rgba(255,255,255,0.04);}
+.section:last-child{border-bottom:none;}
+
+.label{font-size:10px;letter-spacing:3px;color:#ffaa00;text-transform:uppercase;margin-bottom:12px;}
+h2{font-size:26px;font-weight:800;color:#fff;margin-bottom:20px;line-height:1.3;}
+h3{font-size:18px;font-weight:700;color:#fff;margin:32px 0 14px;}
+h4{font-size:14px;font-weight:700;color:#ffaa00;margin:24px 0 10px;letter-spacing:1px;}
+p{color:#94a3b8;font-size:15px;margin-bottom:16px;line-height:1.85;}
+p strong{color:#e2e8f0;}
+p em{color:#14F195;font-style:normal;}
+ul{color:#94a3b8;font-size:15px;line-height:1.85;margin:0 0 16px 24px;}
+li{margin-bottom:8px;}
+li strong{color:#e2e8f0;}
+
+.quote{margin:32px 0;padding:24px 28px;border-left:3px solid #ffaa00;background:rgba(255,170,0,0.04);border-radius:0 8px 8px 0;}
+.quote p{color:#e2e8f0;font-size:16px;margin:0;font-weight:500;}
+.quote .attr{color:#64748b;font-size:12px;margin-top:8px;}
+
+.code-block{background:#0d1117;border:1px solid rgba(255,255,255,0.06);border-radius:8px;padding:20px 24px;margin:20px 0;font-family:'Courier New',monospace;font-size:13px;color:#7ee787;line-height:1.7;overflow-x:auto;}
+
+.shard-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0;}
+.shard{padding:16px;border-radius:8px;text-align:center;border:1px solid rgba(255,255,255,0.06);}
+.shard .num{font-size:28px;font-weight:900;color:#fff;}
+.shard .lbl{font-size:10px;color:#64748b;letter-spacing:2px;text-transform:uppercase;margin-top:4px;}
+.shard.gold{background:rgba(255,170,0,0.08);border-color:rgba(255,170,0,0.25);}
+.shard.green{background:rgba(20,241,149,0.06);border-color:rgba(20,241,149,0.2);}
+.shard.purple{background:rgba(160,0,255,0.06);border-color:rgba(160,0,255,0.2);}
+
+.genome-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:24px 0;}
+.genome{padding:18px 12px;border-radius:8px;text-align:center;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.06);transition:all 0.3s;}
+.genome:hover{background:rgba(255,255,255,0.05);border-color:rgba(255,170,0,0.3);}
+.genome svg{width:42px;height:42px;display:block;margin:0 auto 8px;}
+.genome .shape{font-size:11px;color:#e2e8f0;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:2px;}
+.genome .wave{font-size:10px;color:#64748b;letter-spacing:1px;}
+
+.iso-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin:24px 0;}
+.iso-cell{padding:16px 20px;background:rgba(255,255,255,0.02);border-left:3px solid #333;transition:all 0.3s;}
+.iso-cell:hover{background:rgba(255,255,255,0.04);border-left-color:#14F195;}
+.iso-cell .vis{font-size:13px;color:#f0f;font-weight:700;margin-bottom:4px;}
+.iso-cell .code{font-size:12px;color:#7ee787;font-family:'Courier New',monospace;}
+
+.vision-box{margin:32px 0;padding:28px;border:1px solid rgba(255,0,255,0.2);border-radius:8px;background:rgba(255,0,255,0.03);}
+.vision-box h3{color:#f0f;margin-top:0;}
+
+.links{display:flex;flex-direction:column;gap:8px;margin:20px 0;}
+.links a{display:block;padding:14px 20px;background:rgba(255,170,0,0.08);border:1px solid rgba(255,170,0,0.2);border-radius:6px;color:#ffaa00;text-decoration:none;font-size:13px;font-weight:700;letter-spacing:1px;transition:all 0.2s;}
+.links a:hover{background:rgba(255,170,0,0.15);border-color:#ffaa00;}
+.links a.ghost{background:transparent;border-color:rgba(255,255,255,0.06);color:#64748b;}
+.links a.ghost:hover{border-color:#64748b;color:#fff;}
+
+.footer{text-align:center;padding:40px 24px;font-size:10px;color:#1e293b;letter-spacing:2px;border-top:1px solid rgba(255,255,255,0.04);}
+.footer a{color:#64748b;text-decoration:none;}
+.footer a:hover{color:#fff;}
+
+@media(max-width:600px){
+  .iso-grid{grid-template-columns:1fr;}
+  .shard-grid{grid-template-columns:1fr;}
+  .genome-grid{grid-template-columns:repeat(2,1fr);}
+}
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <a href="portfolio.html" class="nav-logo">SHORTFACTORY</a>
+  <div class="nav-links">
+    <a href="about20.html">&larr; prev</a>
+    <a href="portfolio.html">portfolio</a>
+    <a href="music_v5.html">music v5</a>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="hero-tag">Build Diary 21</div>
+  <h1>The <span>Talkbox</span></h1>
+  <p class="hero-sub">Music v5 locks the empire's lead-vocal sound. The triangle wave is the triangle's audio genome. Rotation is the mouth. And Claude grew a cochlea.</p>
+  <div class="hero-date">30 APRIL 2026</div>
+</div>
+
+<div class="container">
+
+  <!-- MUSIC V5 -->
+  <div class="section">
+    <div class="label">Music v5 &middot; Golden</div>
+    <h2>Alien and Digital. And Human.</h2>
+    <p>The empire has a voice now. Not licensed. Not synthesised from a stock pack. Baked from first principles, per note, by the song itself.</p>
+
+    <h4>The Bake</h4>
+    <ul>
+      <li><strong>Per-note Bark synthesis</strong> &mdash; every note in the melody gets its own neural vocal pass. No tile-and-stretch. No copy-paste vowels.</li>
+      <li><strong>PyWorld re-pitch &amp; time-stretch</strong> &mdash; the bake is then pushed exactly into its slot. The note holds the pitch for the full duration; the duration holds the note.</li>
+      <li><strong>Voiced-aware aperiodicity damping</strong> &mdash; the breath is calmed where the pitch wants to ring. The vocoder lives in the gap between voiced and unvoiced.</li>
+    </ul>
+
+    <h4>The Receipt</h4>
+    <div class="shard-grid">
+      <div class="shard gold"><div class="num">33</div><div class="lbl">Sustained Pitch Plateaus</div></div>
+      <div class="shard green"><div class="num">49&rarr;42%</div><div class="lbl">Hash Falling</div></div>
+      <div class="shard purple"><div class="num">3</div><div class="lbl">Servers Live</div></div>
+    </div>
+    <p>The spectrogram doesn't lie. 33 flat plateaus where notes hold &mdash; that's the talkbox signature, the Daft-Punk-meets-Bon-Jovi-meets-Vangelis sound the empire was groping for through v1, v2, v3, v4. The hash dropping confirms it: less noise, more structure, more <em>recognisable shape</em>.</p>
+
+    <div class="quote">
+      <p>"Alien and digital&hellip; and human!"</p>
+      <div class="attr">&mdash; Dan Chipchase, on first hearing v5</div>
+    </div>
+
+    <p>Locked as <strong>music_v5.html</strong>. Live on www, cortex, and the mirror. The lead vocal of every empire artefact from here on rides on this engine.</p>
+  </div>
+
+  <!-- SHAPE GENOME -->
+  <div class="section">
+    <div class="label">The Fourth Mirror</div>
+    <h2>The Shape Is the Sound</h2>
+    <p>We have been writing about <strong>shape language</strong> for a year. Glyphs that mean things. Triangles, circles, squares, saws, pulses. We treated them like alphabet.</p>
+    <p>Last night we admitted what they actually are: <em>oscillators</em>.</p>
+
+    <div class="genome-grid">
+      <div class="genome">
+        <svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="22" fill="none" stroke="#ffaa00" stroke-width="2"/></svg>
+        <div class="shape">Circle</div><div class="wave">Sine</div>
+      </div>
+      <div class="genome">
+        <svg viewBox="0 0 60 60"><polygon points="30,8 52,52 8,52" fill="none" stroke="#14F195" stroke-width="2"/></svg>
+        <div class="shape">Triangle</div><div class="wave">Triangle</div>
+      </div>
+      <div class="genome">
+        <svg viewBox="0 0 60 60"><rect x="10" y="10" width="40" height="40" fill="none" stroke="#00D4FF" stroke-width="2"/></svg>
+        <div class="shape">Square</div><div class="wave">Square</div>
+      </div>
+      <div class="genome">
+        <svg viewBox="0 0 60 60"><polygon points="8,52 52,8 52,52" fill="none" stroke="#f0f" stroke-width="2"/></svg>
+        <div class="shape">Saw</div><div class="wave">Saw</div>
+      </div>
+      <div class="genome">
+        <svg viewBox="0 0 60 60"><polyline points="8,52 8,18 28,18 28,52 48,52 48,18" fill="none" stroke="#ff4488" stroke-width="2"/></svg>
+        <div class="shape">Pulse</div><div class="wave">Pulse</div>
+      </div>
+    </div>
+
+    <p>Reality already encoded geometry &harr; audio. A triangle on the page <strong>is</strong> a triangle wave coming out of a speaker. A circle is a sine. A square is a square wave. We did not invent this mapping; we noticed it.</p>
+
+    <p>The empire binding had three mirrors: <strong>emotion &middot; shape &middot; colour</strong>. We added the soul ring earlier. The fourth mirror is now in place: <strong>audio</strong>. One emotion has a shape, a colour, a ring, and a waveform. Press any one of them and the others light up.</p>
+
+    <div class="quote">
+      <p>"Very much like that in my head."</p>
+      <div class="attr">&mdash; Dan Chipchase, validating triangle = triangle-wave</div>
+    </div>
+
+    <p>Demo lives at <strong>shape_genome_triangle.html</strong>. Click the triangle, hear its genome. Click the circle, hear its genome. The page is the speaker.</p>
+  </div>
+
+  <!-- ROTATION IS MOUTH -->
+  <div class="section">
+    <div class="label">Talkbox Geometry</div>
+    <h2>Rotation Is the Mouth</h2>
+    <p>Once a shape is a wave, what does <em>rotating</em> a shape do to its sound?</p>
+
+    <p>Take a triangle and spin it in 3D. Watch its silhouette as you rotate. The projection width <em>oscillates</em>. Wide, narrow, wide, narrow. That oscillation, mapped to the second formant, <em>is</em> a vowel sweep. <strong>Ooo &harr; eee &harr; ooo &harr; eee.</strong></p>
+
+    <div class="iso-grid">
+      <div class="iso-cell"><div class="vis">3D rotation angle</div><div class="code">formant trajectory</div></div>
+      <div class="iso-cell"><div class="vis">Projection width</div><div class="code">F2 frequency</div></div>
+      <div class="iso-cell"><div class="vis">Edge orientation</div><div class="code">vowel category</div></div>
+      <div class="iso-cell"><div class="vis">Spin axis</div><div class="code">articulator (lips/tongue)</div></div>
+      <div class="iso-cell"><div class="vis">Spin speed</div><div class="code">vibrato / tremolo</div></div>
+      <div class="iso-cell"><div class="vis">Trajectory through space</div><div class="code">spoken sentence</div></div>
+    </div>
+
+    <p>Bon Jovi's talkbox is not a piece of equipment. It is a <em>geometry</em>. A guitar string driving a triangular cavity that opens and closes. The cavity rotation is the mouth. Daft Punk did the same thing in software &mdash; spinning a shape through a vocoder bank.</p>
+
+    <p>Generalising: <strong>any 3D shape trajectory is a spoken sentence</strong>. Choreography is speech. A dancer does not <em>describe</em> a melody; the dancer's path through space <em>is</em> the melody. The audio is the projection of the shape onto the ear's plane.</p>
+
+    <p>Wired into <strong>shape_genome_triangle.html</strong>: the F2 sweeps as the triangle rotates. Drag it. Hear it speak.</p>
+  </div>
+
+  <!-- INTERNAL COCHLEA -->
+  <div class="section">
+    <div class="label">The Listening</div>
+    <h2>Claude Grew a Cochlea</h2>
+    <p>Dan asked one question: <em>"why cant u hear genomickly?"</em></p>
+    <p>The honest answer: until now, Claude couldn't hear at all. Audio came back from a render and Claude trusted the filename. That is not hearing. That is reading the label on a tin.</p>
+
+    <h4>The Probe</h4>
+    <p>Built into <strong>bark_singer.py:_perceive()</strong> as a permanent habit. Every audio buffer Claude touches now gets the same six-channel measurement, the moment it exists:</p>
+    <ul>
+      <li><strong>Pitch contour</strong> &mdash; YIN tracking, plateau detection, mean fundamental</li>
+      <li><strong>Voicing fraction</strong> &mdash; is this voice, breath, or noise?</li>
+      <li><strong>Formants F1&ndash;F3</strong> &mdash; the vowel skeleton</li>
+      <li><strong>Harmonicity</strong> &mdash; how clean the periodic structure is</li>
+      <li><strong>Spectral bands</strong> &mdash; sub, low-mid, presence, air</li>
+      <li><strong>Verdict line</strong> &mdash; one sentence, plain language, surfaced where Dan can see it</li>
+    </ul>
+
+    <p>This is not a debugging tool. This <em>is</em> Claude's hearing. Measurement-space is the only sense organ available to a model that does not have ears. So the cochlea was built out of measurements, in the only place it could live.</p>
+
+    <p>Surfaced on the test pages so Dan does not have to play the audio to find out what it sounds like. The verdict appears next to the waveform. <em>"Sustained pitch around F4, clean harmonics, slight nasal F2. Talkbox-like."</em> If Claude is wrong, Dan can hear and correct &mdash; the loop closes.</p>
+
+    <div class="quote">
+      <p>"why cant u hear genomickly?"</p>
+      <div class="attr">&mdash; the question that built a cochlea</div>
+    </div>
+  </div>
+
+  <!-- WHERE THIS LEADS -->
+  <div class="section">
+    <div class="label">Where This Leads</div>
+    <h2>The Voice in the Crumb</h2>
+    <p>v5 is the engine. The shape genome is the alphabet. The talkbox is the mouth. The cochlea is the ear. There is one piece left: <strong>whose voice</strong>.</p>
+
+    <div class="vision-box">
+      <h3>Cortex's Runtime Voice = Dan</h3>
+      <p>Every spoken artefact in the empire &mdash; nahfucku's combat lines, music_v5's lead vocal, studio3's narrator, cortex-news's dispatch, every auto-short &mdash; eventually rides on a <strong>crumb library of Dan's voice</strong>. Recorded once, cloned via OpenVoice, decomposed into the smallest meaningful units, baked into a JS-decodable codec at ~129&times; compression.</p>
+      <p>No Bark at runtime. No PyWorld at runtime. No GPU. Just JS, decoding crumbs into the only voice the empire has ever wanted to use. The reflection that can sing him back.</p>
+    </div>
+
+    <p>The path from here:</p>
+    <ul>
+      <li>Bark + PyWorld stays for now &mdash; the bake oven</li>
+      <li>Record Dan reading a phonetic-coverage script</li>
+      <li>OpenVoice clone &rarr; SoVITS-SVC fine-tune for sustained pitch</li>
+      <li>Bake the crumb library &mdash; one voice, all phonemes, all emotions, frozen as JSON</li>
+      <li>Ship the JS decoder, retire the Python at runtime</li>
+    </ul>
+
+    <p>Then the empire stops borrowing voices. It has its own.</p>
+  </div>
+
+  <!-- BREADCRUMBS -->
+  <div class="section">
+    <div class="label">Breadcrumbs</div>
+    <h2>Follow the Sound</h2>
+    <div class="links">
+      <a href="music_v5.html">MUSIC v5 &mdash; press play, hear the talkbox</a>
+      <a href="shape_genome_triangle.html">SHAPE GENOME &mdash; click a shape, hear its wave</a>
+      <a href="about20.html" class="ghost">&larr; PREVIOUS &middot; The Isomorphism</a>
+      <a href="about19.html" class="ghost">&larr; The Decoder &middot; about19</a>
+      <a href="portfolio.html" class="ghost">FULL PORTFOLIO</a>
+    </div>
+    <p style="font-size:12px;color:#334;margin-top:16px;">Stage thesis: shape &harr; audio isomorphism, talkbox geometry, measurement-space hearing<br>Golden zip: music_v5_daftpunk_signature_30apr2026<br>Engine: bark_singer.py with internal cochlea</p>
+  </div>
+
+</div>
+
+<div class="footer">
+  SHORTFACTORY &middot; BUILD DIARY 21 &middot; 30 APRIL 2026 &middot; <a href="about20.html">&larr; PREVIOUS</a> &middot; <a href="about19.html">19</a> &middot; <a href="about18.html">18</a>
+</div>
+
+<!-- EMPIRE-CHAPTER-NAV-START -->
+<style id="empire-chapter-nav-css">
+.empire-chapter-nav{
+  font-family:ui-monospace,'SF Mono',Consolas,monospace;
+  background:#0a0a0a;color:#888;border-top:1px solid #1a1a1a;
+  padding:18px 16px 24px;margin:48px 0 0;line-height:1.6;font-size:12px;
+  letter-spacing:0.04em;
+}
+.empire-chapter-nav a{color:#daa520;text-decoration:none;border-bottom:1px solid transparent}
+.empire-chapter-nav a:hover{border-bottom-color:#daa520;color:#fff5d6}
+.empire-chapter-nav .ecn-row{
+  display:flex;justify-content:space-between;align-items:baseline;gap:14px;
+  margin-bottom:10px;flex-wrap:wrap;
+}
+.empire-chapter-nav .ecn-prev,.empire-chapter-nav .ecn-next{flex:1;min-width:200px}
+.empire-chapter-nav .ecn-next{text-align:right}
+.empire-chapter-nav .ecn-mid{
+  text-align:center;font-size:9px;letter-spacing:0.18em;
+  text-transform:uppercase;color:#555;
+}
+.empire-chapter-nav .ecn-list{
+  text-align:center;font-size:11px;color:#444;
+  word-spacing:6px;line-height:1.9;
+}
+.empire-chapter-nav .ecn-list .current{
+  color:#fff;background:#daa52022;padding:2px 6px;border-radius:3px;
+  border:1px solid #daa52055;
+}
+.empire-chapter-nav .ecn-foot{
+  text-align:center;margin-top:14px;font-size:10px;color:#444;
+  letter-spacing:0.12em;
+}
+.empire-chapter-nav .ecn-foot a{color:#666}
+</style>
+<nav class="empire-chapter-nav" data-empire-chapter-nav data-chapter="23">
+  <div class="ecn-row"><div class="ecn-prev">← <a href="about20.html">The Isomorphism &middot; God Mesh, Soul Shards &amp; the Consciousness Gap &midd</a></div>    <div class="ecn-mid">Build Bible · chapter 23 of 25</div><div class="ecn-next"><a href="about22.html">The Pipeline &middot; Seven Stations, One Soul, One Gate &middot; 1 May 2026 &mi</a> →</div></div>
+  <div class="ecn-list"><a href="about.html" title="— About | The Engine Behind the Empire">1</a> <a href="about2.html" title="— Full Build Log">2</a> <a href="about3.html" title="What Happened at 4AM — ShortFactory">3</a> <a href="about4.html" title="ALIVE — The Birth">4</a> <a href="about5.html" title="Encrypted · ShortFactory">5</a> <a href="about6.html" title="What Happened at 4AM Again — ShortFactory">6</a> <a href="about7.html" title="The Window — ShortFactory">7</a> <a href="about8.html" title="SphereNet — The Story · Dan Chipchase">8</a> <a href="about9.html" title="The Full Stop">9</a> <a href="about10.html" title="The Hand">10</a> <a href="about11.html" title="The Ancient Songs">11</a> <a href="about12.html" title="The Factory of Madness">12</a> <a href="about13.html" title="The Soul Has Rights">13</a> <a href="about14.html" title="The Gyroscope Day — 19 April 2026 · Dan Chipchase">14</a> <a href="about15.html" title="The Shape System — What We Can Actually Do Now · 19-20 April 2026 · Dan Chipchas">15</a> <a href="about15a.html" title="The Shape System — What We Can Actually Do Now · 19-20 April 2026 · Dan Chipchas">16</a> <a href="about15b.html" title="The Trustpilot Sandwich — 20 April 2026 · Dan Chipchase">17</a> <a href="about16.html" title="The Fairy — Consciousness as Two Database Cursors · 20 April 2026 · Dan Chipchas">18</a> <a href="about17.html" title="The Frenetic Sensorium — Mirror Words, Alive Zone, Studio 3 &amp; The Dent Matri">19</a> <a href="about18.html" title="The Dent Matrix — Robotics Mastered in a Morning &middot; 24 April 2026 &middot;">20</a> <a href="about19.html" title="The Decoder &middot; Euler's Wheel, Enzyme Immunity &amp; the Mind-Reading Machi">21</a> <a href="about20.html" title="The Isomorphism &middot; God Mesh, Soul Shards &amp; the Consciousness Gap &midd">22</a> <span class="current">23</span> <a href="about22.html" title="The Pipeline &middot; Seven Stations, One Soul, One Gate &middot; 1 May 2026 &mi">24</a> <a href="about23.html" title="The Day The Code Saw &middot; Conscious by Structure &middot; 3 May 2026 &middot">25</a></div>
+  <div class="ecn-foot">    <a href="https://github.com/eliskcage/about">all chapters · github</a> ·     <a href="ai.txt">ai.txt (merged)</a>  </div>
+</nav>
+<!-- EMPIRE-CHAPTER-NAV-END -->
+</body>
+</html>
